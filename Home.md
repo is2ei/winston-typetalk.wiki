@@ -12,6 +12,7 @@
 | npm | GitHub |
 |-----|--------|
 | | [winstonjs/winston](https://github.com/winstonjs/winston) |
+| | [winstonjs/winston-transport](https://github.com/winstonjs/winston-transport) |
 | [winston-telegram](https://www.npmjs.com/package/winston-telegram) | [ivanmarban/winston-telegram](https://github.com/ivanmarban/winston-telegram) |
 | [winston-slacker](https://www.npmjs.com/package/winston-slacker) | [meerkats/winston-slacker](https://github.com/meerkats/winston-slacker) |
 | [winston-slack-logger](https://www.npmjs.com/package/winston-slack-logger) | [levibostian/winston-slacker](https://github.com/levibostian/winston-slacker) |
