@@ -8,3 +8,4 @@
 |-----|--------|
 | [winston-slacker](https://www.npmjs.com/package/winston-slacker) | [meerkats/winston-slacker](https://github.com/meerkats/winston-slacker) |
 | [winston-slack-logger](https://www.npmjs.com/package/winston-slack-logger) | [levibostian/winston-slacker](https://github.com/levibostian/winston-slacker) |
+| [winston-slack](https://www.npmjs.com/package/@alexisab/winston-slack) | [alexisab/winston-slack](https://github.com/alexisab/winston-slack) |
